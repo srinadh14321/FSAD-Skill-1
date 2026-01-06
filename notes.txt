@@ -1,0 +1,5 @@
+FSAD SKILL 1 – GIT
+
+This project is created using Spring Tool Suite.
+Git is used for version control.
+No GitHub push done yet.
